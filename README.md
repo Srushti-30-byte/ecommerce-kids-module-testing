@@ -17,6 +17,6 @@ This project includes manual testing of the Kids section of an eCommerce applica
 ## 🛠️Tools Used
 - Google Sheets / PDF Documentation
 - Sauce Labs / Compatibility Testing
-- 
+
 ## 📌Overview
 This project demonstrates end-to-end manual testing process.
