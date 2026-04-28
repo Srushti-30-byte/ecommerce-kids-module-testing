@@ -1,8 +1,8 @@
-# E-commerce Kids Module Testing
+# 🛒E-commerce Kids Module Testing
 
 This project includes manual testing of the Kids section of an eCommerce application.
 
-## Contents
+## 📂Contents
 - Test Scenarios & Test Cases
 - Test Case Execution Report
 
@@ -14,8 +14,9 @@ This project includes manual testing of the Kids section of an eCommerce applica
 - Compatibility Testing
 - Adhoc Testing
 
-## Tools Used
+## 🛠️Tools Used
 - Google Sheets / PDF Documentation
 - Sauce Labs / Compatibility Testing
-
+- 
+## 📌Overview
 This project demonstrates end-to-end manual testing process.
